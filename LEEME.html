@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es-SV"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Guía rápida | Sitio TB Industrias</title>
+<style>body{font:17px/1.6 system-ui,Arial,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;color:#1B1D1E;background:#F3F4F1}h1{font-size:2rem;margin:0 0 8px}h2{margin:36px 0 8px;border-top:4px solid #CFE21C;padding-top:14px}code{background:#E2E4DF;padding:1px 6px;border-radius:3px}li{margin:6px 0}.n{background:#fff;border-left:5px solid #FF5A1F;padding:12px 16px;margin:16px 0}</style></head>
+<body>
+<h1>Guía rápida de su sitio web</h1>
+<p>Este sitio son archivos simples (sin base de datos ni mensualidad obligatoria). Usted lo edita desde el navegador y sube los archivos a su hosting.</p>
+
+<h2>1. Ver el sitio en su computadora</h2>
+<p>Abra <code>index.html</code> con doble clic. Para editar, abra <code>editar.html</code>.</p>
+
+<h2>2. Cambiar textos y fotos</h2>
+<ol>
+<li>Abra <code>editar.html</code> y elija la página (Inicio, Reflectivos, Industriales, Bordado).</li>
+<li>Haga clic en cualquier texto y escriba. Haga clic en una foto para reemplazarla (se comprime sola, no hace falta prepararla).</li>
+<li>En las listas (galería, preguntas frecuentes) aparecen botones para <b>Duplicar</b> o <b>Quitar</b> elementos.</li>
+<li><b>Datos del negocio</b>: WhatsApp, teléfono, dirección, horario, correo, mapa, Google Analytics (ID G-XXXX) y Meta Pixel.</li>
+<li><b>Texto para Google</b>: título y descripción que aparecen en los resultados de búsqueda.</li>
+<li>Al terminar pulse <b>Descargar cambios</b>: se baja un .zip. Descomprímalo y suba esos archivos a su hosting, reemplazando los del mismo nombre.</li>
+</ol>
+<div class="n">Los cambios se guardan solo al descargar y subir los archivos. Lo que escriba en el editor no se publica hasta que lo suba.</div>
+<p>Si cambia una foto, revise que la descripción (texto alternativo) siga siendo correcta; si necesita cambiarla, pídamelo o edite el atributo <code>alt</code> en el HTML.</p>
+
+<h2>3. Publicar en internet (gratis) y conectar su dominio</h2>
+<ol>
+<li><b>Hosting gratis:</b> GitHub Pages (ya lo usa su página actual) o Cloudflare Pages (subir la carpeta arrastrando).</li>
+<li><b>Dominio:</b> cómprelo en Cloudflare Registrar o Porkbun (.com ronda 10–12 USD al año). Después apúntelo al hosting siguiendo las instrucciones de la plataforma.</li>
+<li>En <code>config.js</code> (o en <b>Datos del negocio</b>) ponga <code>sitioUrl</code> con su dominio nuevo, por ejemplo <code>https://sudominio.com</code>, y vuelva a descargar y subir.</li>
+</ol>
+
+<h2>4. Medición</h2>
+<ul><li>Cree una propiedad de Google Analytics 4 y pegue el ID en <b>Datos del negocio</b>. El sitio ya envía los eventos <code>click_whatsapp</code>, <code>click_llamada</code> y <code>generate_lead</code> (formulario); márquelos como conversiones en Analytics.</li>
+<li>Verifique el dominio en Google Search Console y envíe <code>sitemap.xml</code>.</li></ul>
+
+<h2>Archivos</h2>
+<ul><li><code>index.html</code> y las otras 3 páginas, <code>estilos.css</code>, <code>app.js</code>, <code>editor.js</code>, <code>config.js</code></li>
+<li><code>imagenes/</code>: fotos en WebP. <code>sitemap.xml</code>, <code>robots.txt</code>, <code>404.html</code>, <code>favicon.svg</code></li></ul>
+</body></html>
