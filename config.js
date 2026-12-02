@@ -8,7 +8,7 @@ window.TB_CONFIG = {
   "correo": "",
   "mapaUrl": "https://maps.app.goo.gl/KmtRnGtsgFkxPnrS9",
   "sitioUrl": "https://tbindustrias-dot.github.io/tb-industrias-landing",
-  "ga4": "",
+  "ga4": "G-MPPJP98WSM",
   "metaPixel": "2201785970367322",
   "paginas": [
     {
