@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /editar.html
+Sitemap: https://tbindustrias-dot.github.io/tb-industrias-landing/sitemap.xml
